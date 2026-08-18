@@ -27,9 +27,7 @@ function submitForm() {
 <template>
   <form @submit.prevent="submitForm">
     <input v-model="participantName" type="text" placeholder="Participant Name" />
-
     <input v-model="studentId" type="text" placeholder="Student ID" />
-
     <input v-model="email" type="email" placeholder="Email" />
 
     <select v-model="event">
@@ -39,7 +37,6 @@ function submitForm() {
       <option>Technology Summit</option>
       <option>Student Leadership Seminar</option>
     </select>
-
     <p>Attendance Type</p>
     <label>
       <input v-model="attendance" type="radio" value="On-site" />
